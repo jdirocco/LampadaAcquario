@@ -1,0 +1,5 @@
+.DS_Store
+.pio/
+*.bin
+*.elf
+*.tmp
